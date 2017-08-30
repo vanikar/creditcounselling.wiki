@@ -1,0 +1,1 @@
+[Consolidated Credit in Edmonton](http://www.consolidatedcredit.ca/)
