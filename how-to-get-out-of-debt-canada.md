@@ -1,0 +1,1 @@
+[How to get out of debt Canada](http://www.consolidatedcredit.ca/credit-card-debt/get-out-of-debt/)
