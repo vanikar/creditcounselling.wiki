@@ -1,0 +1,1 @@
+[Disadvantages of consumer proposal](http://www.consolidatedcredit.ca/financial-news/article/tag/disadvantages-of-consumer-proposal/)
