@@ -1,0 +1,1 @@
+[Line of credit vs credit card](https://www.consolidatedcredit.ca/financial-news/article/line-of-credit-vs-credit-card/)
